@@ -14,7 +14,7 @@ MSc Data Science Candidate
 
 ---
 
-## About me
+## 👩‍💻 About me
 I am an MSc candidate in Data Science at the University of Naples Federico II, with a Bachelor's degree in Digital Culture and Communication (110/110 cum laude).
 
 My academic journey combines an interdisciplinary background in digital contexts with a strong quantitative foundation in statistics and machine learning.
@@ -23,7 +23,7 @@ My experience covers the full data science workflow, from data collection, datas
 
 I am particularly interested in building data-driven solutions that turn complex data into meaningful insights to support decision-making.
 
-## Technical Skills
+## 🛠️ Technical Skills
 
 **Programming Languages:** Python · R · SQL
 
@@ -39,8 +39,8 @@ I am particularly interested in building data-driven solutions that turn complex
 
 **Tools & Platforms:** Power BI · Streamlit · Bonita BPM · GitHub · Google Colab
 
-## Selected Projects
-### Statistical Learning & Data Analysis - Startup Survival Prediction
+## 📂 Selected Projects
+### 📈 Statistical Learning & Data Analysis - Startup Survival Prediction
 
 End-to-end data science project focused on the statistical analysis and predictive modelling of startup failure risk using Crunchbase data on 66,368 startups. The project integrates exploratory data analysis, preprocessing, feature engineering, supervised and unsupervised learning, with potential applications in venture capital and investment risk management.
 
@@ -48,7 +48,7 @@ End-to-end data science project focused on the statistical analysis and predicti
 
 🔗 [View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Jupyter Notebook](https://github.com/alessandracosentino/startup-survival-prediction/blob/main/Statistical_Learning_Startup_Survival.ipynb) | [Full HTML Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
 
-### Text Mining & NLP - LuisaViaRoma Review Analysis: From Bag of Words to LLMs
+### 🧠 Text Mining & NLP - LuisaViaRoma Review Analysis: From Bag of Words to LLMs
 
 Collaborative end-to-end NLP project focused on text analysis, sentiment classification and customer experience assessment using approximately 10,000 Trustpilot reviews of LuisaViaRoma collected through web scraping. The project compares lexicon-based approaches, traditional machine learning models and transformer-based architectures, integrating topic modelling to identify recurring themes and sources of customer dissatisfaction.
 
@@ -68,10 +68,11 @@ End-to-end data science project focused on the statistical analysis and forecast
 🔗 [View Repository](https://github.com/alessandracosentino/hypertension-streamlit-app) | [Live Application](https://hypertension-forecasting.streamlit.app/)
 
 
-**Financial Time Series**
+### 💹 Financial Time Series & Quantitative Finance
 Quantitative analysis in R: volatility modeling, Value at Risk and portfolio allocation.
-<!-- add repository link -->
 
-## Languages
+*Coming soon — Repository under preparation.*
+
+## 🌐 Languages
 
 Italian (native) · English (advanced) · Spanish (basic)
