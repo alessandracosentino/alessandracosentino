@@ -58,10 +58,6 @@ Collaborative end-to-end NLP project focused on text analysis, sentiment classif
 
 [View Repository](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs) | [English Project Documentation](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs/blob/main/README.en.md)
 
-**Data Management**
-Data workflow from heterogeneous sources: cleaning, integration, relational databases and Power BI dashboards.
-<!-- add repository link -->
-
 **Business Intelligence**
 Time series analysis and an interactive Streamlit app for visualization and forecasting.
 <!-- add repository link -->
