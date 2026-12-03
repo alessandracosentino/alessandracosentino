@@ -46,7 +46,7 @@ End-to-end data science project focused on the statistical analysis and predicti
 
 **Methods:** Exploratory Data Analysis, Feature Engineering, PCA, K-Means Clustering, Regularised Logistic Regression, Decision Tree and Random Forest.
 
-[View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Jupyter Notebook](https://github.com/alessandracosentino/startup-survival-prediction/blob/main/Statistical_Learning_Startup_Survival.ipynb) | [Full HTML Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
+🔗 [View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Jupyter Notebook](https://github.com/alessandracosentino/startup-survival-prediction/blob/main/Statistical_Learning_Startup_Survival.ipynb) | [Full HTML Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
 
 ### Text Mining & NLP - LuisaViaRoma Review Analysis: From Bag of Words to LLMs
 
@@ -56,10 +56,16 @@ Collaborative end-to-end NLP project focused on text analysis, sentiment classif
 
 **Co-author:** [Elena Cascone](https://github.com/elenacascone)
 
-[View Repository](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs) | [English Project Documentation](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs/blob/main/README.en.md)
+🔗 [View Repository](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs) | [English Project Documentation](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs/blob/main/README.en.md)
 
-**Business Intelligence**
-Time series analysis and an interactive Streamlit app for visualization and forecasting.
+
+### 📊 Time Series Analysis & Business Intelligence - Hypertension Forecasting
+
+End-to-end data science project focused on the statistical analysis and forecasting of synthetic cardiovascular monitoring data. The project integrates time series modelling, comparative evaluation of forecasting models and the development and deployment of an interactive Streamlit web application for data exploration, visualisation and predictive analytics.
+
+**Methods:** Time Series Decomposition, Stationarity Testing (ADF and KPSS), ACF/PACF Analysis, ARIMA, SARIMA, Prophet and Out-of-Sample Forecast Evaluation (MAE, RMSE, MAPE).
+
+🔗 [View Repository](https://github.com/alessandracosentino/hypertension-streamlit-app) | [Live Application](https://hypertension-forecasting.streamlit.app/)
 
 
 **Financial Time Series**
