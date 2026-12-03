@@ -3,7 +3,7 @@
 <h3 align="center">Junior Data Scientist</h3>
 
 <p align="center">
-MSc Data Science Candidate | University of Naples Federico II
+MSc Data Science Candidate 
 </p>
 
 <p align="center">
@@ -40,10 +40,13 @@ I am particularly interested in building data-driven solutions that turn complex
 **Tools & Platforms:** Power BI · Streamlit · Bonita BPM · GitHub · Google Colab
 
 ## Selected Projects
+### Statistical Learning & Data Analysis - Startup Survival Prediction
 
-**Statistical Learning & Data Analysis**
-End-to-end data science pipelines on real datasets: exploratory analysis, preprocessing, feature engineering, and comparison of supervised and unsupervised models.
-<!-- add repository link -->
+End-to-end data science project focused on the statistical analysis and predictive modelling of startup failure risk using Crunchbase data on 66,368 startups. The project integrates exploratory data analysis, preprocessing, feature engineering, supervised and unsupervised learning, with potential applications in venture capital and investment risk management.
+
+**Methods:** Exploratory Data Analysis, Feature Engineering, PCA, K-Means Clustering, Regularised Logistic Regression, Decision Tree and Random Forest.
+
+[View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Full Project Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
 
 **Text Mining & NLP**
 Analysis and classification of text data using Bag of Words, topic modeling (LDA) and supervised learning, compared with BERT-based models and Large Language Models.
