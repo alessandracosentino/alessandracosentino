@@ -46,7 +46,7 @@ End-to-end data science project focused on the statistical analysis and predicti
 
 **Methods:** Exploratory Data Analysis, Feature Engineering, PCA, K-Means Clustering, Regularised Logistic Regression, Decision Tree and Random Forest.
 
-[View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Full Project Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
+[View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Jupyter Notebook](https://github.com/alessandracosentino/startup-survival-prediction/blob/main/Statistical_Learning_Startup_Survival.ipynb) | [Full HTML Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
 
 **Text Mining & NLP**
 Analysis and classification of text data using Bag of Words, topic modeling (LDA) and supervised learning, compared with BERT-based models and Large Language Models.
