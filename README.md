@@ -48,9 +48,15 @@ End-to-end data science project focused on the statistical analysis and predicti
 
 [View Repository](https://github.com/alessandracosentino/startup-survival-prediction) | [Jupyter Notebook](https://github.com/alessandracosentino/startup-survival-prediction/blob/main/Statistical_Learning_Startup_Survival.ipynb) | [Full HTML Report](https://alessandracosentino.github.io/startup-survival-prediction/Statistical_Learning_Startup_Survival.html)
 
-**Text Mining & NLP**
-Analysis and classification of text data using Bag of Words, topic modeling (LDA) and supervised learning, compared with BERT-based models and Large Language Models.
-<!-- add repository link -->
+### Text Mining & NLP - LuisaViaRoma Review Analysis: From Bag of Words to LLMs
+
+Collaborative end-to-end NLP project focused on text analysis, sentiment classification and customer experience assessment using approximately 10,000 Trustpilot reviews of LuisaViaRoma collected through web scraping. The project compares lexicon-based approaches, traditional machine learning models and transformer-based architectures, integrating topic modelling to identify recurring themes and sources of customer dissatisfaction.
+
+**Methods:** Web Scraping, Text Preprocessing, Bag of Words, TF-IDF, VADER, Naive Bayes, Decision Tree, Random Forest, Support Vector Machine (SVM), BERT Fine-Tuning and LDA Topic Modelling.
+
+**Co-author:** [Elena Cascone](https://github.com/elenacascone)
+
+[View Repository](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs) | [English Project Documentation](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs/blob/main/README.en.md)
 
 **Data Management**
 Data workflow from heterogeneous sources: cleaning, integration, relational databases and Power BI dashboards.
