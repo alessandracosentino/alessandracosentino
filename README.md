@@ -60,7 +60,7 @@ Collaborative end-to-end NLP project focused on text analysis, sentiment classif
 
 **Business Intelligence**
 Time series analysis and an interactive Streamlit app for visualization and forecasting.
-<!-- add repository link -->
+
 
 **Financial Time Series**
 Quantitative analysis in R: volatility modeling, Value at Risk and portfolio allocation.
