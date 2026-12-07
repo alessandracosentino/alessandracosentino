@@ -58,6 +58,14 @@ Collaborative end-to-end NLP project focused on text analysis, sentiment classif
 
 🔗 [View Repository](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs) | [English Project Documentation](https://github.com/elenacascone/LuisaViaRoma-Review-Analysis-From-Bag-of-Words-to-LLMs/blob/main/README.en.md)
 
+### 💹 Financial Time Series Analysis & Quantitative Finance
+
+A collection of six applied quantitative finance case studies in R, focused on financial time series analysis, volatility modelling, financial risk measurement, dynamic asset pricing and portfolio optimisation.
+
+**Methods:** AR Models, ARCH and GARCH-Type Models, RiskMetrics, Value at Risk (VaR), Extreme Value Theory (EVT), Multivariate EWMA, State Space Models, Dynamic CAPM, Kalman Smoothing, Mean-Variance Portfolio Optimisation and Quadratic Programming.
+
+🔗 [View Repository](https://github.com/alessandracosentino/financial-time-series-and-quantitative-finance)
+
 
 ### 📊 Time Series Analysis & Business Intelligence - Hypertension Forecasting
 
@@ -66,12 +74,6 @@ End-to-end data science project focused on the statistical analysis and forecast
 **Methods:** Time Series Decomposition, Stationarity Testing (ADF and KPSS), ACF/PACF Analysis, ARIMA, SARIMA, Prophet and Out-of-Sample Forecast Evaluation (MAE, RMSE, MAPE).
 
 🔗 [View Repository](https://github.com/alessandracosentino/hypertension-streamlit-app) | [Live Application](https://hypertension-forecasting.streamlit.app/)
-
-
-### 💹 Financial Time Series & Quantitative Finance
-Quantitative analysis in R: volatility modeling, Value at Risk and portfolio allocation.
-
-*Coming soon — Repository under preparation.*
 
 ## 🌐 Languages
 
